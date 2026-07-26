@@ -1,133 +1,232 @@
+<!--
+  ╔═══════════════════════════════════════════════════════════════════════════════╗
+  ║                         💎  KAZNATOK  (КАЗНАТОК)  💎                         ║
+  ║                   Современный Ruby-клиент платёжного шлюза                    ║
+  ╚═══════════════════════════════════════════════════════════════════════════════╝
+-->
+
 <div align="center">
 
-# 💎 Kaznatok (КазнаТок) v3.0.0
+<img src="https://img.shields.io/badge/💎_KAZNATOK-v3.0.0-8B0000?style=for-the-badge&logo=ruby&logoColor=white&labelColor=CC0000" alt="Kaznatok v3.0.0" width="420"/>
 
-### 🏦 Современный Ruby-клиент для платёжного шлюза КазнаТок
+<br/><br/>
+
+<a href="https://rubygems.org/gems/kaznatok"><img src="https://img.shields.io/gem/v/kaznatok?style=flat-square&logo=rubygems&logoColor=white&label=Gem&color=E9573F" alt="Gem Version"/></a>
+<a href="https://www.ruby-lang.org/"><img src="https://img.shields.io/badge/Ruby-≥_2.7.0-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby"/></a>
+<a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="License"/></a>
+<a href="#-разработка"><img src="https://img.shields.io/badge/Tests-Passing-brightgreen?style=flat-square&logo=githubactions&logoColor=white" alt="Tests"/></a>
+<a href="#-установка"><img src="https://img.shields.io/badge/Dependencies-Zero-success?style=flat-square&logo=ruby&logoColor=white" alt="Dependencies"/></a>
+<a href="https://github.com/Otec999/kaznatok/stargazers"><img src="https://img.shields.io/github/stars/Otec999/kaznatok?style=flat-square&logo=github&logoColor=white&color=f5c542" alt="Stars"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🔐_Безопасность-HMAC_SHA1-2ea44f?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Security"/>
+<img src="https://img.shields.io/badge/⚡_Скорость-Ноль_зависимостей-blue?style=for-the-badge&logo=fastly&logoColor=white" alt="Speed"/>
+<img src="https://img.shields.io/badge/🛡️_Защита-ChronoShield-red?style=for-the-badge&logo=shield&logoColor=white" alt="Fraud Protection"/>
+<img src="https://img.shields.io/badge/🌍_Языки-RU_|_EN-8A2BE2?style=for-the-badge&logo=translate&logoColor=white" alt="Languages"/>
+
+<br/><br/>
 
 ---
 
-[![Gem Version](https://badge.fury.io/rb/kaznatok.svg)](https://rubygems.org/gems/kaznatok)
-[![Ruby](https://img.shields.io/badge/Ruby-%3E%3D%202.7.0-red?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
-[![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen?logo=githubactions&logoColor=white)](#-разработка)
-
-**🔐 Безопасность • ⚡ Скорость • 🛡️ Защита от мошенничества • 🌍 Двуязычная документация**
+<p align="center">
+  <i>Полнофункциональный Ruby gem для безопасной обработки онлайн-платежей<br/>
+  через платёжный шлюз <b>КазнаТок</b> с корпоративным уровнем надёжности.<br/><br/>
+  <b>Production-ready • Thread-safe • Zero dependencies</b></i>
+</p>
 
 ---
 
 </div>
 
-## 📋 Содержание
+<br/>
 
-| 🇷🇺 Русский | 🇬🇧 English |
-|:---|:---|
-| [О проекте](#-о-проекте) | [About](#-about) |
-| [Установка](#-установка) | [Installation](#-installation) |
-| [Конфигурация](#️-конфигурация) | [Configuration](#️-configuration) |
-| [Использование](#-использование) | [Usage](#-usage) |
-| [Продвинутые функции](#-продвинутые-функции) | [Advanced Features](#-advanced-features) |
-| [Обработка ошибок](#-обработка-ошибок) | [Error Handling](#-error-handling) |
-| [Справочник API](#-справочник-api) | [API Reference](#-api-reference) |
-| [Разработка](#-разработка) | [Development](#-development) |
+## 📑 Навигация
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="#-о-проекте"><b>🌟<br/>О проекте</b></a></td>
+    <td align="center"><a href="#-установка"><b>📦<br/>Установка</b></a></td>
+    <td align="center"><a href="#️-конфигурация"><b>⚙️<br/>Конфигурация</b></a></td>
+    <td align="center"><a href="#-использование"><b>🚀<br/>Использование</b></a></td>
+    <td align="center"><a href="#-продвинутые-функции"><b>🛡️<br/>Функции</b></a></td>
+    <td align="center"><a href="#-справочник-api"><b>📖<br/>API</b></a></td>
+    <td align="center"><a href="#-разработка"><b>🔧<br/>Разработка</b></a></td>
+  </tr>
+</table>
+
+<br/>
 
 ---
 
 ## 🌟 О проекте
 
+<table>
+<tr>
+<td width="50%">
+
+### 🇷🇺 Русский
+
 **КазнаТок** — это готовый к продакшену Ruby gem для интеграции с платёжным шлюзом **Kaznatok (КазнаТок)**. Предоставляет безопасный, хорошо протестированный интерфейс для обработки онлайн-платежей с функциями корпоративной надёжности.
 
-### ✨ Основные возможности
+Проект использует **только стандартную библиотеку Ruby** — никаких внешних зависимостей. Все криптографические операции (HMAC-SHA1) выполняются через встроенные модули `openssl` и `digest`.
 
-| Функция | Описание |
-|---------|----------|
-| 💳 **Платёжные операции** | Авторизация, подтверждение списания и возврат |
-| 🔐 **Подпись HMAC-SHA1** | Криптографическая аутентификация каждого запроса |
-| 🔄 **Умные повторы** | Экспоненциальная задержка при временных сбоях |
-| 🛡️ **Circuit Breaker** | Защита от каскадных отказов с автовосстановлением |
-| 🔁 **Защита от дублей** | Thread-safe предотвращение повторных платежей |
-| ✅ **Верификация вебхуков** | Constant-time проверка HMAC-подписи callback-уведомлений |
-| 💚 **Мониторинг** | Проверка доступности шлюза без проведения платежа |
-| 🔗 **Middleware Pipeline** | Расширяемая цепочка обработки запросов/ответов |
-| ⏱️ **ChronoShield** | Многоуровневая система защиты от мошенничества |
-| 🧵 **Потокобезопасность** | Все компоненты используют Mutex |
-| 📦 **Без зависимостей** | Только стандартная библиотека Ruby (`net/http`, `openssl`, `digest`) |
+</td>
+<td width="50%">
 
----
-
-## 🌟 About
+### 🇬🇧 English
 
 **Kaznatok** is a production-ready Ruby gem for integrating with the **Kaznatok (КазнаТок)** electronic payment gateway. It provides a secure, well-tested interface for processing online payments with enterprise-grade reliability features.
 
-### ✨ Key Features
+The project uses **only the Ruby standard library** — zero external dependencies. All cryptographic operations (HMAC-SHA1) are performed via built-in `openssl` and `digest` modules.
 
-| Feature | Description |
-|---------|-------------|
-| 💳 **Payment Operations** | Authorization, Checkout, and Reversal transactions |
-| 🔐 **HMAC-SHA1 Signing** | Cryptographic message authentication for every request |
-| 🔄 **Smart Retry** | Exponential backoff retry logic for transient failures |
-| 🛡️ **Circuit Breaker** | Cascading failure protection with auto-recovery |
-| 🔁 **Idempotency Guard** | Thread-safe duplicate payment prevention |
-| ✅ **Webhook Verifier** | Constant-time HMAC signature verification |
-| 💚 **Health Check** | Gateway availability monitoring without payments |
-| 🔗 **Middleware Pipeline** | Extensible request/response processing chain |
-| ⏱️ **ChronoShield** | Multi-layer fraud protection system |
-| 🧵 **Thread-Safe** | All components use Mutex for concurrent safety |
-| 📦 **Zero Dependencies** | Uses only Ruby stdlib (`net/http`, `openssl`, `digest`) |
+</td>
+</tr>
+</table>
+
+<br/>
+
+### ✨ Возможности
+
+<table>
+<tr>
+<td width="50%">
+
+| | Возможность | Описание |
+|:--:|-------------|----------|
+| 💳 | **Платёжные операции** | Авторизация, подтверждение списания и возврат средств |
+| 🔐 | **HMAC-SHA1 подпись** | Криптографическая аутентификация каждого запроса |
+| 🔄 | **Умные повторы** | Экспоненциальная задержка при временных сбоях |
+| 🛡️ | **Circuit Breaker** | Защита от каскадных отказов с автовосстановлением |
+| 🔁 | **Защита от дублей** | Thread-safe предотвращение повторных платежей |
+| ✅ | **Вебхук-верификатор** | Constant-time HMAC проверка callback-уведомлений |
+
+</td>
+<td width="50%">
+
+| | Feature | Description |
+|:--:|---------|-------------|
+| 💳 | **Payment Operations** | Authorization, Checkout, Reversal |
+| 🔐 | **HMAC-SHA1 Signing** | Cryptographic authentication per request |
+| 🔄 | **Smart Retry** | Exponential backoff for transient failures |
+| 🛡️ | **Circuit Breaker** | Cascading failure protection |
+| 🔁 | **Idempotency Guard** | Thread-safe duplicate prevention |
+| ✅ | **Webhook Verifier** | Constant-time signature verification |
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%">
+
+| | Возможность | Описание |
+|:--:|-------------|----------|
+| 💚 | **Мониторинг** | Проверка доступности шлюза без платежа |
+| 🔗 | **Middleware Pipeline** | Расширяемая цепочка запросов/ответов |
+| ⏱️ | **ChronoShield** | Многоуровневая антифрод-система |
+| 🧵 | **Потокобезопасность** | Все компоненты используют Mutex |
+| 📦 | **Без зависимостей** | Только Ruby stdlib |
+
+</td>
+<td width="50%">
+
+| | Feature | Description |
+|:--:|---------|-------------|
+| 💚 | **Health Check** | Gateway monitoring without payment |
+| 🔗 | **Middleware Pipeline** | Extensible request/response chain |
+| ⏱️ | **ChronoShield** | Multi-layer fraud protection |
+| 🧵 | **Thread-Safe** | Mutex in all shared structures |
+| 📦 | **Zero Dependencies** | Ruby stdlib only |
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ---
 
 ## 📦 Установка
 
-Добавьте в ваш `Gemfile`:
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🇷🇺 Установка
+
+<br/>
 
 ```ruby
+# Gemfile
 gem 'kaznatok'
 ```
-
-Затем выполните:
 
 ```bash
 bundle install
 ```
 
-Или установите напрямую:
-
 ```bash
 gem install kaznatok
 ```
+
+</td>
+<td width="50%" align="center">
 
 ### 🇬🇧 Installation
 
-Add to your `Gemfile`:
+<br/>
 
 ```ruby
+# Gemfile
 gem 'kaznatok'
 ```
-
-Then run:
 
 ```bash
 bundle install
 ```
 
-Or install directly:
-
 ```bash
 gem install kaznatok
 ```
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
 
 ---
 
 ## ⚙️ Конфигурация
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/⚠️_Все_секреты_через_ENV-НИКОГДА_не_хардкодить!-red?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Security Warning"/>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🇷🇺 Настройка
+
 ```ruby
 require 'kaznatok'
 
 Kaznatok.configure do |config|
-  # Обязательные параметры — загружайте из переменных окружения!
-  config.endpoint       = ENV['KAZNATOK_ENDPOINT']       # URL шлюза
-  config.terminal       = ENV['KAZNATOK_TERMINAL']       # ID терминала
-  config.secret_key     = ENV['KAZNATOK_SECRET_KEY']     # Секретный ключ (hex)
+  # Обязательные параметры — из ENV!
+  config.endpoint       = ENV['KAZNATOK_ENDPOINT']
+  config.terminal       = ENV['KAZNATOK_TERMINAL']
+  config.secret_key     = ENV['KAZNATOK_SECRET_KEY']
 
   # Информация о мерчанте
   config.merchant_name  = 'Мой Магазин'
@@ -137,14 +236,15 @@ Kaznatok.configure do |config|
   config.gmt_offset     = '+3'
 
   # Настройки надёжности
-  config.retry_count    = 3        # Количество попыток повтора
-  config.retry_delay    = 1.0      # Базовая задержка в секундах (экспоненциальная)
-  config.timeout        = 30       # Таймаут HTTP в секундах
-  config.ssl_verify     = true     # Проверка SSL-сертификата
+  config.retry_count    = 3
+  config.retry_delay    = 1.0
+  config.timeout        = 30
+  config.ssl_verify     = true
 end
 ```
 
-> ⚠️ **Предупреждение безопасности:** Все чувствительные значения (`endpoint`, `terminal`, `secret_key`) **ДОЛЖНЫ** загружаться из переменных окружения. Никогда не храните их в коде!
+</td>
+<td width="50%">
 
 ### 🇬🇧 Configuration
 
@@ -152,10 +252,10 @@ end
 require 'kaznatok'
 
 Kaznatok.configure do |config|
-  # Required — load from environment variables!
-  config.endpoint       = ENV['KAZNATOK_ENDPOINT']       # Gateway URL
-  config.terminal       = ENV['KAZNATOK_TERMINAL']       # Terminal ID
-  config.secret_key     = ENV['KAZNATOK_SECRET_KEY']     # Hex-encoded secret key
+  # Required — load from ENV!
+  config.endpoint       = ENV['KAZNATOK_ENDPOINT']
+  config.terminal       = ENV['KAZNATOK_TERMINAL']
+  config.secret_key     = ENV['KAZNATOK_SECRET_KEY']
 
   # Merchant information
   config.merchant_name  = 'My Shop'
@@ -165,45 +265,65 @@ Kaznatok.configure do |config|
   config.gmt_offset     = '+3'
 
   # Reliability settings
-  config.retry_count    = 3        # Number of retry attempts
-  config.retry_delay    = 1.0      # Base delay in seconds (exponential backoff)
-  config.timeout        = 30       # HTTP timeout in seconds
-  config.ssl_verify     = true     # SSL certificate verification
+  config.retry_count    = 3
+  config.retry_delay    = 1.0
+  config.timeout        = 30
+  config.ssl_verify     = true
 end
 ```
 
-> ⚠️ **Security Warning:** All sensitive values (`endpoint`, `terminal`, `secret_key`) **MUST** be loaded from environment variables. Never hardcode them in source code!
+</td>
+</tr>
+</table>
 
-### 📊 Параметры конфигурации / Configuration Parameters
+<details>
+<summary><b>📊 Все параметры конфигурации / All Configuration Parameters</b></summary>
 
-| Параметр | По умолчанию | Описание / Description |
-|----------|-------------|----------------------|
-| `endpoint` | `nil` | URL шлюза / Gateway URL |
-| `terminal` | `nil` | ID терминала / Terminal ID |
-| `secret_key` | `nil` | Секретный ключ (hex) / Hex-encoded secret key |
-| `merchant_name` | `nil` | Название магазина / Merchant display name |
-| `merchant_url` | `nil` | Сайт магазина / Merchant website URL |
-| `merchant_email` | `nil` | Email магазина / Merchant contact email |
-| `country_code` | `nil` | Код страны ISO / ISO country code |
-| `gmt_offset` | `nil` | Смещение часового пояса / GMT timezone offset |
-| `user_agent` | `"Kaznatok Ruby Gem 3.0.0"` | HTTP User-Agent header |
-| `retry_count` | `3` | Макс. попыток / Max retry attempts |
-| `retry_delay` | `1.0` | Базовая задержка (сек) / Base retry delay (seconds) |
-| `timeout` | `30` | Таймаут HTTP (сек) / HTTP timeout (seconds) |
-| `ssl_verify` | `true` | Проверка SSL / Verify SSL certificates |
-| `debug` | `nil` | Режим отладки / Enable debug mode |
+<br/>
+
+| Параметр | По умолчанию | 🇷🇺 Описание | 🇬🇧 Description |
+|----------|-------------|-------------|----------------|
+| `endpoint` | `nil` | URL шлюза | Gateway URL |
+| `terminal` | `nil` | ID терминала | Terminal ID |
+| `secret_key` | `nil` | Секретный ключ (hex) | Secret key (hex) |
+| `merchant_name` | `nil` | Название магазина | Merchant name |
+| `merchant_url` | `nil` | Сайт магазина | Merchant website |
+| `merchant_email` | `nil` | Email магазина | Merchant email |
+| `country_code` | `nil` | Код страны ISO | ISO country code |
+| `gmt_offset` | `nil` | Часовой пояс GMT | GMT offset |
+| `retry_count` | `3` | Макс. попыток | Max retries |
+| `retry_delay` | `1.0` | Базовая задержка (с) | Base delay (s) |
+| `timeout` | `30` | HTTP таймаут (с) | HTTP timeout (s) |
+| `ssl_verify` | `true` | Проверка SSL | SSL verification |
+| `debug` | `nil` | Режим отладки | Debug mode |
+
+</details>
+
+<br/>
 
 ---
 
 ## 🚀 Использование
 
-### 💳 Авторизация (`tr_type = 0`)
-
 <div align="center">
 
-*Блокирует средства на счёте держателя карты*
+| Операция | Тип | Код | Назначение |
+|:---:|:---:|:---:|---|
+| 💳 **Авторизация** | `AUTH` | `0` | Блокировка средств на карте |
+| 💰 **Списание** | `CHECKOUT` | `21` | Подтверждение и списание |
+| ↩️ **Возврат** | `REVERSAL` | `24` | Отмена транзакции / возврат |
 
 </div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%">
+
+### 💳 Авторизация (`tr_type = 0`)
+
+*Блокирует средства на счёте держателя карты*
 
 ```ruby
 options = Kaznatok::Request.options_for_request(
@@ -219,13 +339,12 @@ result = Kaznatok::Request.process(options)
 # => true при успехе
 ```
 
+</td>
+<td width="50%">
+
 ### 💰 Подтверждение списания (`tr_type = 21`)
 
-<div align="center">
-
-*Подтверждает списание средств после успешной авторизации*
-
-</div>
+*Подтверждает списание после авторизации*
 
 ```ruby
 options = Kaznatok::Request.options_for_request(
@@ -233,20 +352,21 @@ options = Kaznatok::Request.options_for_request(
   currency: 'RUB',
   order:    'ORD-20260726-001',
   tr_type:  Kaznatok::TransactionType::CHECKOUT,
-  rrn:      '123456789012',      # Retrieval Reference Number
-  intref:   'ABCDEF123456'       # Internal Reference Number
+  rrn:      '123456789012',
+  intref:   'ABCDEF123456'
 )
 
 result = Kaznatok::Request.process(options)
 ```
+
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### ↩️ Возврат (`tr_type = 24`)
 
-<div align="center">
-
-*Отменяет ранее авторизованную или подтверждённую транзакцию*
-
-</div>
+*Отменяет ранее проведённую транзакцию*
 
 ```ruby
 options = Kaznatok::Request.options_for_request(
@@ -261,74 +381,79 @@ options = Kaznatok::Request.options_for_request(
 result = Kaznatok::Request.process(options)
 ```
 
-### 🇬🇧 Usage
+</td>
+<td width="50%" align="center" valign="middle">
+
+<br/><br/>
+
+> **🛡️ Все запросы автоматически подписываются HMAC-SHA1**
+> 
+> **🔄 При сбоях — экспоненциальный backoff до 3 попыток**
+>
+> **🔁 Каждая транзакция защищена от дублирования**
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary>Click to expand English examples</summary>
+<summary><b>🇬🇧 English Usage Examples</b></summary>
 
-#### 💳 Authorization (`tr_type = 0`)
-
-```ruby
-options = Kaznatok::Request.options_for_request(
-  amount:   1500.50,
-  currency: 'RUB',
-  order:    'ORD-20260726-001',
-  tr_type:  Kaznatok::TransactionType::AUTH,
-  desc:     'Order #ORD-20260726-001',
-  backref:  'https://myshop.example.com/callback'
-)
-
-result = Kaznatok::Request.process(options)
-# => true on success
-```
-
-#### 💰 Checkout (`tr_type = 21`)
+<br/>
 
 ```ruby
+# Authorization (tr_type = 0)
 options = Kaznatok::Request.options_for_request(
-  amount:   1500.50,
-  currency: 'RUB',
-  order:    'ORD-20260726-001',
-  tr_type:  Kaznatok::TransactionType::CHECKOUT,
-  rrn:      '123456789012',
-  intref:   'ABCDEF123456'
+  amount: 1500.50, currency: 'RUB', order: 'ORD-20260726-001',
+  tr_type: Kaznatok::TransactionType::AUTH,
+  desc: 'Order #ORD-20260726-001', backref: 'https://myshop.example.com/callback'
 )
+Kaznatok::Request.process(options)
 
-result = Kaznatok::Request.process(options)
-```
-
-#### ↩️ Reversal (`tr_type = 24`)
-
-```ruby
+# Checkout (tr_type = 21)
 options = Kaznatok::Request.options_for_request(
-  amount:   1500.50,
-  currency: 'RUB',
-  order:    'ORD-20260726-001',
-  tr_type:  Kaznatok::TransactionType::REVERSAL,
-  rrn:      '123456789012',
-  intref:   'ABCDEF123456'
+  amount: 1500.50, currency: 'RUB', order: 'ORD-20260726-001',
+  tr_type: Kaznatok::TransactionType::CHECKOUT,
+  rrn: '123456789012', intref: 'ABCDEF123456'
 )
+Kaznatok::Request.process(options)
 
-result = Kaznatok::Request.process(options)
+# Reversal (tr_type = 24)
+options = Kaznatok::Request.options_for_request(
+  amount: 1500.50, currency: 'RUB', order: 'ORD-20260726-001',
+  tr_type: Kaznatok::TransactionType::REVERSAL,
+  rrn: '123456789012', intref: 'ABCDEF123456'
+)
+Kaznatok::Request.process(options)
 ```
 
 </details>
+
+<br/>
 
 ---
 
 ## 🛡️ Продвинутые функции
 
-### 🔁 Защита от дублирования
-
 <div align="center">
 
-*Предотвращает повторные платежи для одного и того же ключа транзакции*
+<img src="https://img.shields.io/badge/🔁_Idempotency_Guard-Thread--Safe_Dedup-2ea44f?style=for-the-badge" alt="Idempotency"/>
+<img src="https://img.shields.io/badge/🛡️_Circuit_Breaker-Cascading_Failover-red?style=for-the-badge" alt="Circuit Breaker"/>
+<img src="https://img.shields.io/badge/✅_Webhook_Verifier-HMAC_Check-blue?style=for-the-badge" alt="Webhook"/>
+<img src="https://img.shields.io/badge/⏱️_ChronoShield-Fraud_Protection-purple?style=for-the-badge" alt="ChronoShield"/>
 
 </div>
 
-```ruby
-guard = Kaznatok::IdempotencyGuard.new(ttl: 300) # 5 минут TTL
+<br/>
 
+### 🔁 Idempotency Guard — Защита от дублей
+
+> *Предотвращает повторные платежи для одного и того же ключа транзакции*
+
+```ruby
+guard = Kaznatok::IdempotencyGuard.new(ttl: 300) # TTL 5 минут
+
+# Первый вызов — выполнит блок
 result = guard.execute('ORD-001', 1500.50, 'RUB', 0) do
   options = Kaznatok::Request.options_for_request(
     amount: 1500.50, currency: 'RUB', order: 'ORD-001',
@@ -338,89 +463,63 @@ result = guard.execute('ORD-001', 1500.50, 'RUB', 0) do
   Kaznatok::Request.process(options)
 end
 
-# Второй вызов с тем же ключом вернёт кешированный результат
-result2 = guard.execute('ORD-001', 1500.50, 'RUB', 0) { raise "Не выполнится!" }
-# => вернёт кешированный результат, блок НЕ выполнится
+# Второй вызов — вернёт кешированный результат, блок НЕ выполнится!
+result2 = guard.execute('ORD-001', 1500.50, 'RUB', 0) { raise "Не вызовется!" }
 ```
 
-### 🛡️ Circuit Breaker
+### 🛡️ Circuit Breaker — Защита от каскадных отказов
 
-<div align="center">
-
-*Три состояния: закрыт → открыт → полуоткрыт*
-
-</div>
+> *Три состояния: `closed` → `open` → `half_open`*
 
 ```ruby
 breaker = Kaznatok::CircuitBreaker.new(threshold: 5, cooldown: 60)
 
 begin
-  result = breaker.execute do
-    Kaznatok::Request.process(options)
-  end
+  result = breaker.execute { Kaznatok::Request.process(options) }
 rescue Kaznatok::CircuitBreaker::CircuitOpenError => e
   puts "⚠️ Шлюз недоступен. Повтор через #{e.retry_after.round(1)}с"
 end
 
-# Проверка статуса
-puts breaker.status
+# Статус
+breaker.status
 # => { state: :closed, failure_count: 0, threshold: 5, cooldown: 60 }
 ```
 
-### ✅ Верификация вебхуков
+### ✅ Webhook Verifier — Верификация вебхуков
 
-<div align="center">
-
-*Проверяет HMAC-SHA1 подписи входящих callback-уведомлений*
-
-</div>
+> *Constant-time HMAC-SHA1 проверка подписи callback-уведомлений*
 
 ```ruby
 verifier = Kaznatok::WebhookVerifier.new
 
 if verifier.verify(request.body, params['signature'])
-  # ✅ Подпись верна — обрабатываем callback
-  process_payment_notification(params)
+  process_payment_notification(params)  # ✅ Подпись верна
 else
-  # ❌ Подпись не совпадает — отклоняем!
-  halt 403, 'Неверная подпись'
+  halt 403, 'Неверная подпись'          # ❌ Отклоняем
 end
 ```
 
-### 💚 Мониторинг доступности
+### 💚 Health Check — Мониторинг доступности
 
-<div align="center">
-
-*Проверяет доступность шлюза без проведения платежа*
-
-</div>
+> *Проверка доступности шлюза без проведения платежа*
 
 ```ruby
 status = Kaznatok::HealthCheck.ping
-
-puts status
 # => { available: true, latency_ms: 142, status_code: 200 }
 
-if status[:available]
-  puts "✅ Шлюз доступен (#{status[:latency_ms]}мс)"
-else
-  puts "❌ Шлюз недоступен: #{status[:error]}"
-end
+puts status[:available] ? "✅ Шлюз доступен (#{status[:latency_ms]}мс)" 
+                        : "❌ Шлюз недоступен: #{status[:error]}"
 ```
 
-### 🔗 Цепочка Middleware
+### 🔗 Middleware Pipeline — Цепочка обработки
 
-<div align="center">
-
-*Расширяемая цепочка обработки запросов/ответов*
-
-</div>
+> *Расширяемая цепочка request/response обработки*
 
 ```ruby
 pipeline = Kaznatok::Middleware::Pipeline.new
 pipeline.use(Kaznatok::Middleware::LoggerMiddleware.new)
 
-# Пример пользовательского middleware
+# Пользовательский middleware
 class MetricsMiddleware < Kaznatok::Middleware::Base
   def before_request(body)
     @start_time = Time.now
@@ -435,213 +534,190 @@ class MetricsMiddleware < Kaznatok::Middleware::Base
 end
 
 pipeline.use(MetricsMiddleware.new)
-
-body = pipeline.run_before_request(request_body)
-response = pipeline.run_after_response(raw_response)
 ```
 
-### ⏱️ ChronoShield — Защита от мошенничества
+### ⏱️ ChronoShield — Антифрод-система
 
-<div align="center">
-
-*Многоуровневая система защиты от мошенничества*
-
-</div>
+> *Многоуровневая защита: Temporal Fingerprint → Time Lock → Anomaly Detector*
 
 ```ruby
-# Создание щита с пользовательскими параметрами
+# Создание щита
 shield = Kaznatok::ChronoShield.create(
-  time_window: 300,        # Окно защиты от повторов в секундах
+  time_window: 300,        # Окно защиты от повторов (с)
   max_per_minute: 10,      # Лимит запросов в минуту
-  max_amount: 1_000_000    # Максимальная сумма одной транзакции
+  max_amount: 1_000_000    # Макс. сумма одной транзакции
 )
 
-# 🔑 Temporal Fingerprint — уникальный идентификатор транзакции
+# 🔑 Уникальный темпоральный идентификатор
 fp = Kaznatok::ChronoShield.fingerprint
-valid = Kaznatok::ChronoShield.valid_fingerprint?(fp)
+Kaznatok::ChronoShield.valid_fingerprint?(fp)  # => true
 
-# 🔒 Time Lock — защита от replay-атак
-allowed = shield[:time_lock].allowed?('ORD-001')
-# => true (первый вызов), false (повтор в пределах окна)
+# 🔒 Защита от replay-атак
+shield[:time_lock].allowed?('ORD-001')  # => true / false
 
-# 🔍 Anomaly Detector — обнаружение подозрительных паттернов
-check = shield[:anomaly_detector].check(1500.50, 'ORD-001')
+# 🔍 Детектор аномалий
+shield[:anomaly_detector].check(1500.50, 'ORD-001')
 # => { safe: true, reasons: [] }
 
-check = shield[:anomaly_detector].check(5_000_000, 'ORD-SUSPECT')
-# => { safe: false, reasons: ["Сумма 5000000.0 превышает максимум 1000000"] }
+shield[:anomaly_detector].check(5_000_000, 'ORD-SUSPECT')
+# => { safe: false, reasons: ["Сумма превышает максимум"] }
 ```
 
 <details>
-<summary>🇬🇧 English examples</summary>
+<summary><b>🇬🇧 English Examples</b></summary>
 
-### 🔁 Idempotency Guard
+<br/>
 
 ```ruby
-guard = Kaznatok::IdempotencyGuard.new(ttl: 300) # 5 minutes TTL
-
-result = guard.execute('ORD-001', 1500.50, 'RUB', 0) do
-  options = Kaznatok::Request.options_for_request(
-    amount: 1500.50, currency: 'RUB', order: 'ORD-001',
-    tr_type: Kaznatok::TransactionType::AUTH,
-    desc: 'Order', backref: 'https://example.com/callback'
-  )
-  Kaznatok::Request.process(options)
-end
+# Idempotency Guard
+guard = Kaznatok::IdempotencyGuard.new(ttl: 300)
+result = guard.execute('ORD-001', 1500.50, 'RUB', 0) { Kaznatok::Request.process(options) }
 # Second call with same key returns cached result
-```
 
-### 🛡️ Circuit Breaker
-
-```ruby
+# Circuit Breaker
 breaker = Kaznatok::CircuitBreaker.new(threshold: 5, cooldown: 60)
-
 begin
   result = breaker.execute { Kaznatok::Request.process(options) }
 rescue Kaznatok::CircuitBreaker::CircuitOpenError => e
-  puts "⚠️ Gateway unavailable. Retry after #{e.retry_after.round(1)}s"
+  puts "Gateway unavailable. Retry after #{e.retry_after.round(1)}s"
 end
-```
 
-### ✅ Webhook Verifier
-
-```ruby
+# Webhook Verifier
 verifier = Kaznatok::WebhookVerifier.new
-if verifier.verify(request.body, params['signature'])
-  process_payment_notification(params)
-else
-  halt 403, 'Invalid signature'
-end
-```
+verifier.verify(request.body, params['signature'])
 
-### 💚 Health Check
+# Health Check
+Kaznatok::HealthCheck.ping  # => { available: true, latency_ms: 142 }
 
-```ruby
-status = Kaznatok::HealthCheck.ping
-# => { available: true, latency_ms: 142, status_code: 200 }
-```
-
-### 🔗 Middleware Pipeline
-
-```ruby
-pipeline = Kaznatok::Middleware::Pipeline.new
-pipeline.use(Kaznatok::Middleware::LoggerMiddleware.new)
-# Custom middleware...
-```
-
-### ⏱️ ChronoShield
-
-```ruby
-shield = Kaznatok::ChronoShield.create(
-  time_window: 300,
-  max_per_minute: 10,
-  max_amount: 1_000_000
-)
-fp = Kaznatok::ChronoShield.fingerprint
-allowed = shield[:time_lock].allowed?('ORD-001')
-check = shield[:anomaly_detector].check(1500.50, 'ORD-001')
+# ChronoShield
+shield = Kaznatok::ChronoShield.create(time_window: 300, max_per_minute: 10, max_amount: 1_000_000)
+shield[:anomaly_detector].check(1500.50, 'ORD-001')  # => { safe: true, reasons: [] }
 ```
 
 </details>
+
+<br/>
 
 ---
 
 ## ⚠️ Обработка ошибок
 
+<div align="center">
+
+```
+Kaznatok::Error
+├── Kaznatok::ValidationError          # Неверные параметры запроса
+├── Kaznatok::HTTPResponseError         # Сетевые / HTTP ошибки
+├── Kaznatok::GatewayResponseError      # Коды ошибок шлюза
+└── Kaznatok::CircuitBreaker::CircuitOpenError  # Circuit открыт
+```
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%">
+
 ```ruby
+# 🇷🇺 Обработка
 begin
   result = Kaznatok::Request.process(options)
 rescue Kaznatok::ValidationError => e
-  # Неверные параметры (нет полей, неправильный tr_type)
   logger.error("Ошибка валидации: #{e.message}")
-  logger.error("Детали: #{e.errors.inspect}")
-
 rescue Kaznatok::HTTPResponseError => e
-  # Сетевая ошибка или HTTP-статус не 200
-  logger.error("HTTP ошибка: #{e.message} (статус: #{e.response})")
-
+  logger.error("HTTP ошибка: #{e.message}")
 rescue Kaznatok::GatewayResponseError => e
-  # Шлюз вернул код ошибки в теле ответа
-  logger.error("Ошибка шлюза: #{e.error_code} — #{e.message}")
-  logger.error("Сырой ответ: #{e.raw_response}")
-
+  logger.error("Ошибка шлюза: #{e.error_code}")
 rescue Kaznatok::CircuitBreaker::CircuitOpenError => e
-  # Circuit breaker открыт — шлюз недоступен
   logger.warn("Circuit открыт. Повтор через #{e.retry_after}с")
 end
 ```
 
-### 🇬🇧 Error Handling
+</td>
+<td width="50%">
 
 ```ruby
+# 🇬🇧 Error Handling
 begin
   result = Kaznatok::Request.process(options)
 rescue Kaznatok::ValidationError => e
   logger.error("Validation failed: #{e.message}")
 rescue Kaznatok::HTTPResponseError => e
-  logger.error("HTTP error: #{e.message} (status: #{e.response})")
+  logger.error("HTTP error: #{e.message}")
 rescue Kaznatok::GatewayResponseError => e
-  logger.error("Gateway error: #{e.error_code} — #{e.message}")
+  logger.error("Gateway error: #{e.error_code}")
 rescue Kaznatok::CircuitBreaker::CircuitOpenError => e
   logger.warn("Circuit open. Retry after #{e.retry_after}s")
 end
 ```
 
-### 📊 Иерархия ошибок / Error Hierarchy
+</td>
+</tr>
+</table>
 
-```
-Kaznatok::Error (базовый класс / base class)
-├── Kaznatok::ValidationError          # Неверные параметры запроса / Invalid request parameters
-├── Kaznatok::HTTPResponseError         # Сетевые/HTTP ошибки / Network/HTTP failures
-├── Kaznatok::GatewayResponseError      # Коды ошибок шлюза / Gateway error codes
-└── Kaznatok::CircuitBreaker::CircuitOpenError  # Circuit breaker открыт / Circuit breaker open
-```
+<br/>
 
 ---
 
 ## 📖 Справочник API
 
-### Типы транзакций / Transaction Types
+### 🏷️ Типы транзакций
 
 | Константа | Код | 🇷🇺 Описание | 🇬🇧 Description |
-|----------|------|-------------|----------------|
-| `Kaznatok::TransactionType::AUTH` | `0` | Авторизация (блокировка средств) | Authorization (fund blocking) |
-| `Kaznatok::TransactionType::CHECKOUT` | `21` | Подтверждение списания | Checkout (fund deduction) |
-| `Kaznatok::TransactionType::REVERSAL` | `24` | Отмена / возврат | Reversal (cancellation/refund) |
+|----------|:---:|-------------|----------------|
+| `Kaznatok::TransactionType::AUTH` | `0` | Авторизация (блокировка) | Authorization (blocking) |
+| `Kaznatok::TransactionType::CHECKOUT` | `21` | Подтверждение списания | Checkout (deduction) |
+| `Kaznatok::TransactionType::REVERSAL` | `24` | Отмена / возврат | Reversal (refund) |
 
-### Основные модули / Core Modules
+### 📦 Основные модули
 
-| Модуль | Назначение / Purpose |
-|--------|---------------------|
-| `Kaznatok::Request` | Формирование, подписание и отправка / Build, sign, and send requests |
-| `Kaznatok::RequestOptions` | Неизменяемые параметры запроса / Immutable request parameters |
-| `Kaznatok::Configuration` | DSL-конфигурация / DSL configuration |
-| `Kaznatok::TransactionType` | Константы типов транзакций / Transaction type constants |
-| `Kaznatok::IdempotencyGuard` | Защита от дублей / Duplicate payment prevention |
-| `Kaznatok::CircuitBreaker` | Защита от каскадных отказов / Cascading failure protection |
-| `Kaznatok::WebhookVerifier` | Проверка HMAC вебхуков / HMAC webhook verification |
-| `Kaznatok::HealthCheck` | Мониторинг шлюза / Gateway monitoring |
-| `Kaznatok::Middleware::Pipeline` | Цепочка обработки / Request/response chain |
-| `Kaznatok::Middleware::LoggerMiddleware` | Логирование с маскированием / Logging with secret masking |
-| `Kaznatok::ChronoShield` | Фасад защиты от мошенничества / Fraud protection facade |
-| `Kaznatok::ChronoShield::TemporalFingerprint` | Временные идентификаторы / Temporal identifiers |
-| `Kaznatok::ChronoShield::TimeLock` | Защита от повторов / Replay prevention |
-| `Kaznatok::ChronoShield::AnomalyDetector` | Детектор аномалий / Anomaly detection |
+| Модуль | 🇷🇺 Назначение | 🇬🇧 Purpose |
+|--------|---------------|-------------|
+| `Kaznatok::Request` | HTTP-клиент с HMAC-подписью | HTTP client with HMAC signing |
+| `Kaznatok::RequestOptions` | Value object параметров | Immutable request value object |
+| `Kaznatok::Configuration` | DSL-конфигурация | Configuration DSL |
+| `Kaznatok::TransactionType` | Константы типов | Transaction type constants |
+| `Kaznatok::IdempotencyGuard` | Защита от дублей | Duplicate prevention |
+| `Kaznatok::CircuitBreaker` | Защита от каскадных отказов | Cascading failure protection |
+| `Kaznatok::WebhookVerifier` | Проверка HMAC вебхуков | HMAC webhook verification |
+| `Kaznatok::HealthCheck` | Мониторинг шлюза | Gateway health monitoring |
+| `Kaznatok::Middleware::Pipeline` | Цепочка обработки | Request/response pipeline |
+| `Kaznatok::Middleware::LoggerMiddleware` | Логирование + маскирование | Logging with secret masking |
+| `Kaznatok::ChronoShield` | Фасад антифрод-системы | Fraud protection facade |
+| `Kaznatok::ChronoShield::TemporalFingerprint` | Временные идентификаторы | Temporal identifiers |
+| `Kaznatok::ChronoShield::TimeLock` | Защита от replay-атак | Replay attack prevention |
+| `Kaznatok::ChronoShield::AnomalyDetector` | Детектор аномалий | Anomaly detection |
+
+<br/>
 
 ---
 
 ## 🔧 Разработка
 
+<table>
+<tr>
+<td width="50%">
+
+### 🇷🇺 Разработка
+
 ```bash
 # Установка зависимостей
 bundle install
 
-# Запуск тестов
+# Запуск всех тестов
 rake test
+
+# Запуск конкретного теста
+ruby -Ilib:test test/request_test.rb
 
 # Запуск демо
 ruby examples/demo.rb
 ```
+
+</td>
+<td width="50%">
 
 ### 🇬🇧 Development
 
@@ -649,98 +725,137 @@ ruby examples/demo.rb
 # Install dependencies
 bundle install
 
-# Run tests
+# Run all tests
 rake test
+
+# Run specific test
+ruby -Ilib:test test/request_test.rb
 
 # Run demo
 ruby examples/demo.rb
 ```
 
-### 📁 Структура проекта / Project Structure
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 📁 Структура проекта
 
 ```
 kaznatok/
-├── lib/
-│   ├── kaznatok.rb                    # Точка входа / Entry point
-│   └── kaznatok/
-│       ├── version.rb                 # Версия / Version
-│       ├── error.rb                   # Классы ошибок / Error classes
-│       ├── configuration.rb           # Конфигурация / Config DSL
-│       ├── transaction_type.rb        # Типы транзакций / Transaction types
-│       ├── request_options.rb         # Параметры запроса / Request value object
-│       ├── request.rb                 # HTTP-клиент / HTTP client
-│       ├── idempotency_guard.rb       # Кеш дедупликации / Dedup cache
-│       ├── circuit_breaker.rb         # Circuit breaker / Автомат выключения
-│       ├── webhook_verifier.rb        # Верификатор HMAC / HMAC verifier
-│       ├── health_check.rb            # Монитор здоровья / Health monitor
-│       ├── middleware.rb              # Цепочка middleware / Middleware pipeline
-│       ├── chrono_shield.rb           # Защита от мошенничества / Fraud protection
-│       └── chrono_shield/
-│           ├── temporal_fingerprint.rb # Временные метки / Temporal IDs
-│           ├── time_lock.rb            # Блокировка повторов / Replay lock
-│           └── anomaly_detector.rb     # Детектор аномалий / Anomaly detector
-├── test/                              # Тесты / Test suite
-├── examples/                          # Примеры / Demo scripts
-├── kaznatok.gemspec                   # Спецификация гема / Gem specification
-├── Gemfile                            # Зависимости / Dependencies
-├── Rakefile                           # Задачи сборки / Build tasks
-├── CHANGELOG.md                       # История версий / Version history
-├── LICENSE.txt                        # Лицензия MIT / MIT License
-├── CONTRIBUTING.md                    # Правила участия / Contribution guidelines
-├── SECURITY.md                        # Политика безопасности / Security policy
-└── CODE_OF_CONDUCT.md                 # Кодекс поведения / Code of conduct
+│
+├── 📦 lib/
+│   ├── 💎 kaznatok.rb                         # Точка входа / Entry point
+│   └── 📁 kaznatok/
+│       ├── 🔖 version.rb                       # VERSION = "3.0.0"
+│       ├── ⚠️  error.rb                         # Иерархия ошибок / Error hierarchy
+│       ├── ⚙️  configuration.rb                 # DSL-конфигурация / Configuration
+│       ├── 🏷️  transaction_type.rb              # AUTH=0, CHECKOUT=21, REVERSAL=24
+│       ├── 📋 request_options.rb               # Value object параметров
+│       ├── 🌐 request.rb                       # HTTP-клиент + HMAC + retry
+│       ├── 🔁 idempotency_guard.rb             # Кеш + Mutex дедупликации
+│       ├── 🛡️  circuit_breaker.rb               # closed → open → half_open
+│       ├── ✅ webhook_verifier.rb              # Constant-time HMAC проверка
+│       ├── 💚 health_check.rb                  # Мониторинг без платежа
+│       ├── 🔗 middleware.rb                    # Pipeline + Logger
+│       ├── ⏱️  chrono_shield.rb                 # Фасад антифрод-системы
+│       └── 📁 chrono_shield/
+│           ├── 🕐 temporal_fingerprint.rb       # Уникальные временные метки
+│           ├── 🔒 time_lock.rb                  # Защита от replay-атак
+│           └── 🔍 anomaly_detector.rb           # Детектор аномалий
+│
+├── 🧪 test/                                     # Тесты / Test suite
+│   ├── advanced_features_test.rb
+│   ├── chrono_shield_test.rb
+│   ├── configuration_test.rb
+│   └── request_test.rb
+│
+├── 📝 examples/demo.rb                          # Демо-скрипт / Demo
+├── 💎 kaznatok.gemspec                          # Спецификация гема
+├── 📦 Gemfile                                    # Зависимости / Dependencies
+├── 🔨 Rakefile                                   # Задачи сборки / Build tasks
+├── 📖 README.md                                  # Полное руководство / Full guide
+├── 📝 CHANGELOG.md                               # История версий / Version history
+├── 🤝 CONTRIBUTING.md                            # Правила участия / Contribution guide
+├── 🔒 SECURITY.md                                # Политика безопасности / Security policy
+├── 📋 CODE_OF_CONDUCT.md                         # Кодекс поведения / Code of conduct
+└── 📄 LICENSE.txt                                # Лицензия MIT / MIT License
 ```
+
+<br/>
+
+---
+
+## 📊 Статистика проекта
+
+<div align="center">
+
+| Метрика | Значение |
+|:---:|:---:|
+| 📦 Зависимости | **0** (только Ruby stdlib) |
+| 🧪 Тесты | Минitest |
+| 🔒 Безопасность | HMAC-SHA1 + Constant-time сравнение |
+| 🧵 Потокобезопасность | Mutex на всех разделяемых структурах |
+| 📋 Лицензия | MIT |
+| 💎 Версия Ruby | ≥ 2.7.0 |
+| 🌍 Документация | 🇷🇺 Русский + 🇬🇧 English |
+
+</div>
+
+<br/>
 
 ---
 
 ## 📄 Лицензия
 
-Этот проект распространяется под лицензией **MIT**. Подробности в [LICENSE.txt](LICENSE.txt).
+<div align="center">
 
-### 🇬🇧 License
+```
+MIT License • Copyright © 2024–2026 Otec999
+```
 
-This project is licensed under the **MIT License**. See [LICENSE.txt](LICENSE.txt) for details.
+Полный текст: [LICENSE.txt](LICENSE.txt)
 
----
+</div>
 
-## 📝 История изменений
-
-Смотрите [CHANGELOG.md](CHANGELOG.md) для истории версий.
-
-### 🇬🇧 Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for version history.
+<br/>
 
 ---
 
-## 🤝 Участие в разработке
+## 🔗 Ссылки
 
-Мы приветствуем ваш вклад! Ознакомьтесь с [CONTRIBUTING.md](CONTRIBUTING.md) и [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+<div align="center">
 
-### 🇬🇧 Contributing
+<table>
+<tr>
+<td align="center"><a href="CHANGELOG.md"><b>📝<br/>История версий</b></a></td>
+<td align="center"><a href="CONTRIBUTING.md"><b>🤝<br/>Участие в разработке</b></a></td>
+<td align="center"><a href="SECURITY.md"><b>🔒<br/>Безопасность</b></a></td>
+<td align="center"><a href="CODE_OF_CONDUCT.md"><b>📋<br/>Кодекс поведения</b></a></td>
+<td align="center"><a href="https://rubygems.org/gems/kaznatok"><b>💎<br/>RubyGems</b></a></td>
+<td align="center"><a href="https://github.com/Otec999/kaznatok/releases"><b>🏷️<br/>Releases</b></a></td>
+</tr>
+</table>
 
-Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+</div>
 
----
-
-## 🔒 Безопасность
-
-Сообщить об уязвимости: смотрите [SECURITY.md](SECURITY.md).
-
-### 🇬🇧 Security
-
-Report a vulnerability: see [SECURITY.md](SECURITY.md).
+<br/>
 
 ---
 
 <div align="center">
 
-### 💎 Сделано с ❤️ для Ruby-сообщества
+<img src="https://img.shields.io/badge/💎_Сделано_с_любовью-для_Ruby_сообщества-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Made with love"/>
 
-**Kaznatok v3.0.0** — Безопасные платежи, просто.
+<br/><br/>
 
-*Made with ❤️ for the Ruby community*
+**Kaznatok v3.0.0** — Безопасные платежи, просто.<br/>
+*Secure Payments, Simplified.*
 
-[⬆ Наверх / Back to top](#-kaznatok-казнаток-v300)
+<br/>
+
+[⬆ Наверх](#-kaznatok-казнаток-)
 
 </div>
