@@ -1,4 +1,11 @@
-source 'https://rubygems.org'
+# frozen_string_literal: true
 
-# Specify your gem's dependencies in azericard.gemspec
-gemspec
+source "https://rubygems.org"
+
+gemspec name: 'kaznatok'
+
+group :development, :test do
+  gem 'rake', '~> 13.0'
+  gem 'minitest', '~> 5.0'
+  gem 'webmock', '~> 3.0'
+end
