@@ -4,7 +4,7 @@ require_relative '../lib/kaznatok'
 
 # Конфигурация
 Kaznatok.configure do |config|
-  config.endpoint       = ENV.fetch('KAZNATOK_ENDPOINT', 'https://test.azericard.com/cgi-bin/cgi_link')
+  config.endpoint       = ENV.fetch('KAZNATOK_ENDPOINT', 'https://gateway.kaznatok.example.com/cgi-bin/cgi_link')
   config.terminal       = ENV.fetch('KAZNATOK_TERMINAL', '12345678')
   config.secret_key     = ENV.fetch('KAZNATOK_SECRET_KEY', '00112233445566778899AABBCCDDEEFF')
   config.merchant_name  = 'Demo Shop'

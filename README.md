@@ -2,7 +2,7 @@
 
 # 💎 Kaznatok (КазнаТок) v3.0.0
 
-### 🏦 Modern Ruby Client for Kaznatok / AzeriCard Payment Gateway
+### 🏦 Modern Ruby Client for Kaznatok (КазнаТок) Payment Gateway
 
 ---
 
@@ -34,7 +34,7 @@
 
 ## 🌟 About
 
-**Kaznatok** is a production-ready Ruby gem for integrating with the **Kaznatok / AzeriCard** electronic payment gateway. It provides a secure, well-tested interface for processing online payments with enterprise-grade reliability features.
+**Kaznatok** is a production-ready Ruby gem for integrating with the **Kaznatok (КазнаТок)** electronic payment gateway. It provides a secure, well-tested interface for processing online payments with enterprise-grade reliability features.
 
 ### ✨ Key Features
 
@@ -56,7 +56,7 @@
 
 ## 🌟 О проекте
 
-**КазнаТок** — это готовый к продакшену Ruby gem для интеграции с платёжным шлюзом **Kaznatok / AzeriCard**. Предоставляет безопасный, хорошо протестированный интерфейс для обработки онлайн-платежей с функциями корпоративной надёжности.
+**КазнаТок** — это готовый к продакшену Ruby gem для интеграции с платёжным шлюзом **Kaznatok (КазнаТок)**. Предоставляет безопасный, хорошо протестированный интерфейс для обработки онлайн-платежей с функциями корпоративной надёжности.
 
 ### ✨ Основные возможности
 

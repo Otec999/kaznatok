@@ -24,7 +24,7 @@ module Kaznatok
     end
   end
 
-  # Raised when AzeriCard/Kaznatok gateway returns an error in the response body.
+  # Raised when Kaznatok gateway returns an error in the response body.
   class GatewayResponseError < Error
     attr_reader :error_code, :raw_response
 

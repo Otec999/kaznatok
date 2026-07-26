@@ -10,9 +10,9 @@ Gem::Specification.new do |spec|
   spec.authors       = ["Otec999"]
   spec.email         = ["otec999@users.noreply.github.com"]
 
-  spec.summary       = "Modern Ruby interface for Kaznatok/AzeriCard electronic payment system"
-  spec.description   = "Provides a secure, well-tested Ruby interface to the Kaznatok (AzeriCard) online payment processing system. Supports authorization, checkout, reversal transactions with HMAC-SHA1 signing, circuit breaker, idempotency guard, webhook verification, and ChronoShield fraud protection."
-  spec.homepage      = "https://github.com/Otec999/azericard"
+  spec.summary       = "Modern Ruby interface for Kaznatok (КазнаТок) electronic payment system"
+  spec.description   = "Provides a secure, well-tested Ruby interface to the Kaznatok online payment processing system. Supports authorization, checkout, reversal transactions with HMAC-SHA1 signing, circuit breaker, idempotency guard, webhook verification, and ChronoShield fraud protection."
+  spec.homepage      = "https://github.com/Otec999/kaznatok"
   spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 2.7.0"

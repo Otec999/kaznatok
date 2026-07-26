@@ -13,7 +13,7 @@ require_relative 'kaznatok/health_check'
 require_relative 'kaznatok/middleware'
 require_relative 'kaznatok/chrono_shield'
 
-# КазнаТок — Ruby-клиент для платёжного шлюза AzeriCard/Kaznatok.
+# КазнаТок — Ruby-клиент для платёжного шлюза Kaznatok (КазнаТок).
 #
 # @example Базовое использование
 #   Kaznatok.configure do |config|
