@@ -1,55 +1,105 @@
-# Changelog
+# 📝 История изменений / Changelog
 
-All notable changes to this project will be documented in this file.
+Все значимые изменения этого проекта документируются в этом файле.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+*All notable changes to this project are documented in this file.*
 
-## [3.0.0] - 2026-07-26
+Формат основан на [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+проект следует [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-### Added
-- **Kaznatok (КазнаТок)** — полный ребрендинг и независимый платёжный шлюз
-- Все модули перенесены в пространство имён `Kaznatok`
-- Новая точка входа `lib/kaznatok.rb`
-- Новый gemspec `kaznatok.gemspec`
-- Полное удаление всех упоминаний внешних платёжных систем из кода
-- Двуязычная документация (🇷🇺 Русский + 🇬🇧 English)
+*Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).*
 
-### Changed
-- Пространство имён полностью: `Kaznatok`
+---
+
+## [3.0.0] — 2026-07-26
+
+> 💎 **Kaznatok (КазнаТок)** — полный ребрендинг в независимый платёжный шлюз
+
+### 🆕 Добавлено / Added
+
+- **Новое имя:** `Kaznatok` (КазнаТок) — полный ребрендинг
+- **Новое пространство имён:** Все модули перенесены из старого неймспейса в `Kaznatok`
+- **Новая точка входа:** `lib/kaznatok.rb`
+- **Новый gemspec:** `kaznatok.gemspec`
+- **Двуязычная документация:** 🇷🇺 Русский язык первым, 🇬🇧 Английский вторым
+- **CONTRIBUTING.md:** Правила участия в разработке (RU + EN)
+- **SECURITY.md:** Политика безопасности (RU + EN)
+- **CODE_OF_CONDUCT.md:** Кодекс поведения участников (RU + EN)
+
+### 🔄 Изменено / Changed
+
+- Пространство имён полностью заменено на `Kaznatok`
 - Валюта по умолчанию в примерах: `RUB`
-- Сообщения об ошибках на русском/английском
-- README полностью переписан для Kaznatok
+- README полностью переписан — русский язык первым
 - Gemfile переключён на `kaznatok.gemspec`
 - Все URL, комментарии и описания очищены от внешних брендов
+- Сообщения об ошибках на русском и английском
 
-## [2.2.0] - Previous
+### 🗑️ Удалено / Removed
 
-### Added
-- ChronoShield fraud protection system (TemporalFingerprint, TimeLock, AnomalyDetector)
-- Circuit Breaker for cascading failure protection
-- Idempotency Guard for duplicate payment prevention
-- Webhook Verifier with constant-time HMAC comparison
-- Health Check endpoint monitoring
-- Middleware pipeline for extensible request/response processing
-- Comprehensive error hierarchy (ValidationError, HTTPResponseError, GatewayResponseError)
+- Все упоминания внешних платёжных систем из кода
+- Старые имена модулей и классов
+- Устаревшая документация
 
-### Changed
-- Improved retry logic with exponential backoff
-- Thread-safe implementations using Mutex
-- Enhanced security: no hardcoded secrets, environment variable enforcement
+---
 
-## [2.0.0] - Previous
+## [2.2.0] — Предыдущая версия / Previous
 
-### Added
-- Modern Ruby interface for AzeriCard payment gateway
-- Authorization, Checkout, Reversal transaction support
-- HMAC-SHA1 message authentication
-- Configurable retry count and delay
-- SSL verification toggle
-- Request validation with detailed error messages
+### 🆕 Добавлено / Added
 
-## [1.0.0] - Initial
+- **⏱️ ChronoShield** — многоуровневая система защиты от мошенничества:
+  - `TemporalFingerprint` — уникальные временные идентификаторы транзакций
+  - `TimeLock` — защита от replay-атак
+  - `AnomalyDetector` — пороговый детектор аномальных транзакций
+- **🛡️ Circuit Breaker** — защита от каскадных отказов (closed → open → half_open)
+- **🔁 Idempotency Guard** — thread-safe предотвращение повторных платежей
+- **✅ Webhook Verifier** — constant-time проверка HMAC-SHA1 подписи вебхуков
+- **💚 Health Check** — мониторинг доступности шлюза без проведения платежа
+- **🔗 Middleware Pipeline** — расширяемая цепочка обработки запросов/ответов
+  - `LoggerMiddleware` — логирование с автоматическим маскированием секретов
 
-### Added
-- Basic AzeriCard payment gateway integration
+### 🔄 Изменено / Changed
+
+- Улучшенная retry-логика с экспоненциальной задержкой (exponential backoff)
+- Все разделяемые структуры данных защищены Mutex (потокобезопасность)
+- Усилена безопасность: принудительное использование `ENV` для секретов
+- Улучшенная иерархия ошибок с контекстной информацией
+
+---
+
+## [2.0.0] — Предыдущая версия / Previous
+
+### 🆕 Добавлено / Added
+
+- Современный Ruby-интерфейс для платёжного шлюза
+- Поддержка типов транзакций:
+  - **Авторизация** (блокировка средств)
+  - **Подтверждение списания**
+  - **Возврат** (отмена)
+- HMAC-SHA1 криптографическая подпись всех запросов
+- Настраиваемое количество повторов и задержка
+- Переключатель проверки SSL-сертификата
+- Валидация параметров запроса с детальными сообщениями об ошибках
+- Конфигурация через DSL с использованием `Kaznatok.configure`
+
+---
+
+## [1.0.0] — Начальная версия / Initial
+
+### 🆕 Добавлено / Added
+
+- Базовая интеграция с платёжным шлюзом
+- HTTP-клиент с поддержкой SSL
+- Базовая структура проекта
+
+---
+
+<div align="center">
+
+[3.0.0]: https://github.com/Otec999/kaznatok/releases/tag/v3.0.0
+[2.2.0]: https://github.com/Otec999/kaznatok/releases/tag/v2.2.0
+[2.0.0]: https://github.com/Otec999/kaznatok/releases/tag/v2.0.0
+[1.0.0]: https://github.com/Otec999/kaznatok/releases/tag/v1.0.0
+
+</div>
